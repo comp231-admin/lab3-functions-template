@@ -12,5 +12,6 @@ N:          .word   10
 
 .data
 .skip 500
+.align 3            // start sp at a multiple of 8
 stack:
 .end                
